@@ -1,0 +1,204 @@
+{
+  "image_description": "A screenshot of a digital tax invoice document in Thai and English. The document includes company and customer information, tax ID numbers, contact details, invoice number, date, itemized product list with quantities, units, unit prices, and total amounts. The interface above shows a 'Download' button, a 'Back' button, and a digital signature verification message.",
+  "document_type": "tax invoice",
+  "detected_objects": [
+    {
+      "name": "tax invoice document",
+      "confidence": 0.99,
+      "location": "center"
+    },
+    {
+      "name": "download button",
+      "confidence": 0.95,
+      "location": "top center"
+    },
+    {
+      "name": "back button",
+      "confidence": 0.95,
+      "location": "top center, right of download button"
+    },
+    {
+      "name": "digital signature notification bar",
+      "confidence": 0.95,
+      "location": "top below buttons"
+    },
+    {
+      "name": "mouse cursor (hand icon)",
+      "confidence": 0.93,
+      "location": "over download button"
+    }
+  ],
+  "extracted_text": [
+    {
+      "content": "ดาวน์โหลด",
+      "location": "top center, download button",
+      "text_type": "button"
+    },
+    {
+      "content": "กลับ",
+      "location": "top center, back button",
+      "text_type": "button"
+    },
+    {
+      "content": "เอกสารถูกลงลายเซ็นดิจิทัล โดย Supaluck Singjan",
+      "location": "top notification bar",
+      "text_type": "notification"
+    },
+    {
+      "content": "บริษัท ผู้ขายทดสอบ จำกัด (สำนักงานใหญ่)\n999 หมู่ 999 ถ.สาทร 999 แขวงสีลม\nเขตบางรัก กรุงเทพมหานคร 10500\nเลขประจำตัวผู้เสียภาษี 1234567890999\nโทร. 0912345678 อีเมล seller@test.com",
+      "location": "top left of document",
+      "text_type": "header"
+    },
+    {
+      "content": "ลูกค้า บริษัท ผู้ซื้อทดสอบ จำกัด (สำนักงานใหญ่)\nที่อยู่ 99 หมู่ 99 ถ.สาทร 99 แขวงสีลม เขตบางรัก กรุงเทพมหานคร 10500\nเลขประจำตัวผู้เสียภาษี 1234567890123\nโทร. 0812345678 อีเมล buyer@test.com",
+      "location": "left below seller info",
+      "text_type": "body"
+    },
+    {
+      "content": "ใบกำกับภาษี\nTax Invoice",
+      "location": "top right of document",
+      "text_type": "header"
+    },
+    {
+      "content": "ต้นฉบับ",
+      "location": "top right, below tax invoice",
+      "text_type": "sub-header"
+    },
+    {
+      "content": "เลขที่ TIV20210500001\nวันที่ 23/09/2564",
+      "location": "right under header",
+      "text_type": "body"
+    },
+    {
+      "content": "ลำดับ รายการ จำนวน หน่วย ราคา/หน่วย จำนวนเงิน",
+      "location": "table header",
+      "text_type": "table-header"
+    },
+    {
+      "content": "1 สินค้ารายการแรก 2 กล่อง 200.00 400.00 บาท\n2 สินค้ารายการที่สอง 10 แพ็ค 20.00 200.00 บาท",
+      "location": "table rows",
+      "text_type": "table-body"
+    }
+  ],
+  "document_fields": [
+    {
+      "field_name": "Vendor Name",
+      "field_value": "บริษัท ผู้ขายทดสอบ จำกัด (สำนักงานใหญ่)",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Vendor Address",
+      "field_value": "999 หมู่ 999 ถ.สาทร 999 แขวงสีลม เขตบางรัก กรุงเทพมหานคร 10500",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Vendor Tax ID",
+      "field_value": "1234567890999",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Vendor Phone",
+      "field_value": "0912345678",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Vendor Email",
+      "field_value": "seller@test.com",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Customer Name",
+      "field_value": "บริษัท ผู้ซื้อทดสอบ จำกัด (สำนักงานใหญ่)",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Customer Address",
+      "field_value": "99 หมู่ 99 ถ.สาทร 99 แขวงสีลม เขตบางรัก กรุงเทพมหานคร 10500",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Customer Tax ID",
+      "field_value": "1234567890123",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Customer Phone",
+      "field_value": "0812345678",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Customer Email",
+      "field_value": "buyer@test.com",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Invoice Number",
+      "field_value": "TIV20210500001",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Invoice Date",
+      "field_value": "23/09/2564",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 1 Name",
+      "field_value": "สินค้ารายการแรก",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 1 Quantity",
+      "field_value": "2",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 1 Unit",
+      "field_value": "กล่อง",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 1 Unit Price",
+      "field_value": "200.00",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 1 Total",
+      "field_value": "400.00",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 2 Name",
+      "field_value": "สินค้ารายการที่สอง",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 2 Quantity",
+      "field_value": "10",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 2 Unit",
+      "field_value": "แพ็ค",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 2 Unit Price",
+      "field_value": "20.00",
+      "confidence": 1.0
+    },
+    {
+      "field_name": "Item 2 Total",
+      "field_value": "200.00",
+      "confidence": 1.0
+    }
+  ],
+  "colors": [
+    "white",
+    "black",
+    "blue",
+    "gray"
+  ],
+  "scene_type": "document",
+  "estimated_quality": "excellent",
+  "analysis_timestamp": "2023-12-16T15:30:00Z"
+}

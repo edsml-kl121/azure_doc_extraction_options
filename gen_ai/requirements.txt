@@ -1,0 +1,14 @@
+# Dependencies for image_analysis_structured.py
+# Azure OpenAI with vision capabilities and structured output
+
+# OpenAI SDK with Azure support (vision and structured output)
+openai>=1.12.0
+
+# Azure Identity for managed identity authentication
+azure-identity>=1.15.0
+
+# Pydantic for structured output models
+pydantic>=2.6.0
+
+# Environment variable management
+python-dotenv>=1.0.0
